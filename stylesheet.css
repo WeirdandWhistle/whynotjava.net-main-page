@@ -4,6 +4,9 @@
     --light-dark: #393E46;
     --light-light: #948979;
     --light: #DFD0B8;
+
+    --anchor-normal: #2e2edc;
+    --anchor-visited: #7c2cc7;
 }
 
 /* :root {
@@ -102,4 +105,29 @@ section{
 }
 .q-a p{
     margin-left: 3rem;
+}
+
+a:link{
+    color: var(--anchor-normal);
+}
+a:visited{
+    color: var(--anchor-visited);
+}
+
+ad{
+    position: fixed;
+    color: var(--light);
+    background-color: var(--light-dark);
+    border: 3px var(--light-light) solid;
+    border-radius: 10px;
+    bottom: 1rem;
+    right: 1rem;
+    width: 11rem;
+    padding: 1rem;
+}
+button{
+    background-color: transparent;
+    border: 1px var(--light) solid;
+    border-radius: 3px;
+    color: var(--light);
 }

@@ -1,0 +1,1 @@
+document.getElementById('ad').style.display = 'block';
